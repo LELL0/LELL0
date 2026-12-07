@@ -14,6 +14,7 @@
 **Shipping now:**
 [![Calcendar](https://img.shields.io/badge/Calcendar-calcendar.com-22C55E?style=flat-square&logo=googlecalendar&logoColor=white)](https://calcendar.com)
 [![EncChat](https://img.shields.io/badge/EncChat-encchat.xyz-6D28D9?style=flat-square&logo=signal&logoColor=white)](https://encchat.xyz/download)
+[![High Tension](https://img.shields.io/badge/Play_High_Tension-itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://lell0.itch.io/high-tension)
 
 </div>
 
@@ -70,6 +71,7 @@ Professional and client work, built in private or closed-source environments.
 | **🎬 AI Script to Animation Platform** | Zaka.ai collaboration: parses a text prompt into logical scenes, then generates images and 5s clips per scene | Python · Stable Video Diffusion |
 | **🗓️ [Calcendar](https://calcendar.com)** 🟢 *Live* | Multi-tenant client management, scheduling, and billing for practitioners. Recurring bookings with live conflict detection, per-session ledger, admin approval flow. One backend, three surfaces: marketing site, [web app](https://calcendar.com/app), Android APK | Express · MongoDB · Flutter · Docker |
 | **🔐 [EncChat](https://encchat.xyz/download)** 🟢 *Live* | End-to-end encrypted messaging: RSA key exchange with AES session keys, DMs and groups, voice calls, view-once messages, read receipts and presence over STOMP WebSocket. Android APK, plus web and Linux builds | Spring Boot · Flutter · WebSocket · Docker |
+| **⚡ [High Tension (توتر عالي)](https://lell0.itch.io/high-tension)** 🏆 *Game jam winner* | Puzzle game my team of four made for the USEK x BAN Game Jam. You play a stray charge trapped in a building's wiring after a lightning strike, moving only through things that conduct. **[Play it in the browser on itch.io](https://lell0.itch.io/high-tension)**, on phones too, or download for Windows and Linux | Unity · C# · URP · WebGL · Blender |
 | **💧 Water Truck Flow Meter (IoT)** | Embedded volume metering from truck to tank with live field readings and a fallback web UI | Arduino Mega · NodeMCU · Flutter |
 
 ---
