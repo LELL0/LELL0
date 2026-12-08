@@ -1,7 +1,7 @@
 <a href="https://eliaelkhoury.vercel.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" width="100%" alt="Elia El Khoury, Security Automation and DevOps Engineer in Beirut, Lebanon, open to relocation. Cortex XSOAR, agentic AI in the SOC, attack surface management.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+    <img src="assets/header-light.png" width="100%" alt="Elia El Khoury, Security Automation and DevOps Engineer in Beirut, Lebanon, open to relocation. Cortex XSOAR, agentic AI in the SOC, attack surface management.">
   </picture>
 </a>
 
