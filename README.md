@@ -6,17 +6,44 @@
 
 *"Comments Lie Sometimes, Code Never Does."*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-eliaelkhoury.vercel.app-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://eliaelkhoury.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-elia--elkhoury-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elia-elkhoury/)
-[![Email](https://img.shields.io/badge/Email-eliaelkhoury.eng@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eliaelkhoury.eng@gmail.com)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-LELLO-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/LELLO)
-
-**Shipping now:**
-[![Calcendar](https://img.shields.io/badge/Calcendar-calcendar.com-22C55E?style=flat-square&logo=googlecalendar&logoColor=white)](https://calcendar.com)
-[![EncChat](https://img.shields.io/badge/EncChat-encchat.xyz-6D28D9?style=flat-square&logo=signal&logoColor=white)](https://encchat.xyz/download)
-[![High Tension](https://img.shields.io/badge/Play_High_Tension-itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://lell0.itch.io/high-tension)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://eliaelkhoury.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elia-elkhoury/)
+[![Email me](https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eliaelkhoury.eng@gmail.com)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/LELLO)
 
 </div>
+
+---
+
+## 🎮 Try My Game and Apps
+
+Live and free to try. **Click a picture to open it.**
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://lell0.itch.io/high-tension"><img src="assets/high-tension.jpg" width="250" alt="High Tension: click to play it in your browser"></a>
+<br>
+<a href="https://lell0.itch.io/high-tension"><b>⚡ High Tension</b></a>
+<br>
+<sub>🏆 Game jam winning puzzle game.<br>Plays in the browser, phones too.</sub>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://calcendar.com/app"><img src="assets/calcendar.jpg" width="250" alt="Calcendar: click to open the web app"></a>
+<br>
+<a href="https://calcendar.com"><b>🗓️ Calcendar</b></a>
+<br>
+<sub>Scheduling and billing for practitioners.<br>Web app and Android.</sub>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://encchat.xyz/download"><img src="assets/encchat.jpg" width="250" alt="EncChat: click to download it"></a>
+<br>
+<a href="https://encchat.xyz/download"><b>🔐 EncChat</b></a>
+<br>
+<sub>End-to-end encrypted chat and calls.<br>Android, web and Linux.</sub>
+</td>
+</tr>
+</table>
 
 ---
 
