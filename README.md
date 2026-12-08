@@ -22,6 +22,13 @@ Live and free to try. **Click a picture to open it.**
 <table>
 <tr>
 <td align="center" valign="top" width="33%">
+<a href="https://encchat.xyz/download"><img src="assets/encchat.jpg" width="250" alt="EncChat: click to download it"></a>
+<br>
+<a href="https://encchat.xyz/download"><b>🔐 EncChat</b></a>
+<br>
+<sub>End-to-end encrypted chat and calls.<br>Android, web and Linux.</sub>
+</td>
+<td align="center" valign="top" width="33%">
 <a href="https://lell0.itch.io/high-tension"><img src="assets/high-tension.jpg" width="250" alt="High Tension: click to play it in your browser"></a>
 <br>
 <a href="https://lell0.itch.io/high-tension"><b>⚡ High Tension</b></a>
@@ -34,13 +41,6 @@ Live and free to try. **Click a picture to open it.**
 <a href="https://calcendar.com"><b>🗓️ Calcendar</b></a>
 <br>
 <sub>Scheduling and billing for practitioners.<br>Web app and Android.</sub>
-</td>
-<td align="center" valign="top" width="33%">
-<a href="https://encchat.xyz/download"><img src="assets/encchat.jpg" width="250" alt="EncChat: click to download it"></a>
-<br>
-<a href="https://encchat.xyz/download"><b>🔐 EncChat</b></a>
-<br>
-<sub>End-to-end encrypted chat and calls.<br>Android, web and Linux.</sub>
 </td>
 </tr>
 </table>
