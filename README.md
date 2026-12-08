@@ -1,7 +1,7 @@
 <a href="https://eliaelkhoury.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" width="100%" alt="Elia El Khoury, Security Automation and DevOps Engineer in Beirut, Lebanon, open to relocation. Cortex XSOAR, agentic AI in the SOC, attack surface management. 40% lower MTTR, 30+ client environments, 500+ assets per client, 60% faster reporting.">
+    <img src="assets/banner-light.png" width="100%" alt="Elia El Khoury, Security Automation and DevOps Engineer in Beirut, Lebanon, open to relocation. Cortex XSOAR, agentic AI in the SOC, attack surface management.">
   </picture>
 </a>
 
@@ -12,7 +12,7 @@
   <a href="mailto:eliaelkhoury.eng@gmail.com"><img src="https://img.shields.io/badge/Email_me-2454AA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
 </p>
 
-I build the automation behind security operations. At [Coordinates](https://eliaelkhoury.vercel.app/#experience), a UAE security company, I write the Cortex XSOAR playbooks, Python integrations and Docker infrastructure that handle alerts for 30+ client environments, and I built the attack surface platform that watches their external assets. Five years in, working hybrid in Beirut and open to security automation, SOAR and DevSecOps roles.
+I build the automation behind security operations. At [Coordinates](https://eliaelkhoury.vercel.app/#experience), a UAE security company, I write the Cortex XSOAR playbooks, Python integrations and Docker infrastructure that handle our clients' alerts, and I built the attack surface platform that watches their external assets. Five years in, working hybrid in Beirut and open to security automation, SOAR and DevSecOps roles.
 
 ## Try my apps and game
 
@@ -49,10 +49,10 @@ Click a picture to open it.
 Client work, so the code is private and the details are kept general.
 
 **Attack surface management platform**<br>
-<sub>A Python controller, central server and distributed sensors in Docker that watch the external assets of every client: 500+ per client across 30+ environments, with reporting 60% faster.</sub>
+<sub>A Python controller, central server and distributed sensors in Docker that watch the external assets of every client and turn what they find into remediation work.</sub>
 
 **SOAR automation (Cortex XSOAR)**<br>
-<sub>A large library of playbooks, automations and integrations joining SIEM, EDR and WAF tools. MTTR down 40%, manual work down 35%, triage from hours to minutes.</sub>
+<sub>A large library of playbooks, automations and integrations joining SIEM, EDR and WAF tools, so triage takes minutes instead of hours.</sub>
 
 **Phishing check flow**<br>
 <sub>Every reported email checked end to end (attachments, redirect chains, QR codes, lookalike domains, spoofing) and reduced to one verdict on the incident.</sub>
@@ -61,7 +61,7 @@ Client work, so the code is private and the details are kept general.
 <sub>Compares what should exist with what the SIEM and EDR actually see, to find missing assets and silent log sources without scanning anything.</sub>
 
 **AI in the SOC**<br>
-<sub>LLM enrichment and correlation in alert triage, which cut analyst intervention by about 30%. Anything that touches a production machine still goes through a fixed playbook.</sub>
+<sub>LLM enrichment and correlation in alert triage, giving analysts a first read of each alert. Anything that touches a production machine still goes through a fixed playbook.</sub>
 
 ## Open source
 
