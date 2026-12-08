@@ -17,7 +17,7 @@
 
 ## 🎮 Try My Game and Apps
 
-Live and free to try. **Click a picture to open it.**
+Free to try. **Click a picture to open it.**
 
 <table>
 <tr>
@@ -36,11 +36,11 @@ Live and free to try. **Click a picture to open it.**
 <sub>🏆 Game jam winning puzzle game.<br>Plays in the browser, phones too.</sub>
 </td>
 <td align="center" valign="top" width="33%">
-<a href="https://calcendar.com/app"><img src="assets/calcendar.jpg" width="250" alt="Calcendar: click to open the web app"></a>
+<a href="https://calcendar.com"><img src="assets/calcendar.jpg" width="250" alt="Calcendar: click to visit the site"></a>
 <br>
 <a href="https://calcendar.com"><b>🗓️ Calcendar</b></a>
 <br>
-<sub>Scheduling and billing for practitioners.<br>Web app and Android.</sub>
+<sub>Scheduling and billing for practitioners.<br>Paused for now.</sub>
 </td>
 </tr>
 </table>
@@ -66,10 +66,10 @@ My work sits at the intersection of **security engineering** and **modern AI too
 
 - Integrated **agentic AI models** into the SOC for threat detection, alert triage, and incident response, cutting analyst intervention by **~30%**
 - Developed a large library of **Cortex XSOAR playbooks**, **automations**, and **integrations** for SIEM, EDR, and WAF workflows, bringing triage from hours to minutes
-- Built the **ASM platform from scratch** in Python with a distributed sensor-controller architecture and MongoDB backend, tracking **500+ external assets** across **3+ client environments**
+- Built the **ASM platform from scratch** in Python with a distributed sensor-controller architecture and MongoDB backend, tracking **500+ external assets per client** across **30+ client environments**
 - Set up **REST integrations** with third-party security tools to unify log ingestion, detection enrichment, and remediation across client environments
 - Created **20+ offensive simulations** with automated scheduling for continuous external exposure visibility
-- Built an **end-to-end phishing check flow** inspecting inbound email for malicious attachments, phishing indicators, unsafe redirects, squishing, homoglyphs, impersonation, and spoofing
+- Built an **end-to-end phishing check flow** inspecting inbound email for malicious attachments, phishing indicators, unsafe redirects, malicious QR codes (quishing), homoglyphs, impersonation, and spoofing
 - Designed a **passive asset discovery workflow** comparing expected vs. observed coverage to surface blindspots via SIEM queries and EDR telemetry
 - Containerized the sensor stack with **Docker**, cutting deployment time from hours to minutes
 
@@ -93,11 +93,11 @@ Professional and client work, built in private or closed-source environments.
 |---------|-------------|-------|
 | **🌐 Attack Surface Management Platform** | Enterprise ASM with remote controller, central server, and distributed sensor network over 500+ monitored assets. Automated reporting cut generation time by 60% | Python · Docker · MongoDB |
 | **⚡ XSOAR Automations & Integrations** | A large library of playbooks, custom automations, and integrations wiring SIEM, EDR, and WAF into one response surface | Cortex XSOAR · Python · REST |
-| **🎣 Phishing Check Flow** | End-to-end email inspection for malicious attachments, redirect chains, QR abuse (squishing), homoglyphs, impersonation, and spoofing | SOAR · Python · Email Security |
+| **🎣 Phishing Check Flow** | End-to-end email inspection for malicious attachments, redirect chains, QR abuse (quishing), homoglyphs, impersonation, and spoofing | SOAR · Python · Email Security |
 | **🔎 Passive Asset Discovery** | Expected vs. observed coverage reconciliation to surface blindspots and missing log sources without noisy active scanning | SIEM · EDR · Python |
 | **🎬 AI Script to Animation Platform** | Zaka.ai collaboration: parses a text prompt into logical scenes, then generates images and 5s clips per scene | Python · Stable Video Diffusion |
-| **🗓️ [Calcendar](https://calcendar.com)** 🟢 *Live* | Multi-tenant client management, scheduling, and billing for practitioners. Recurring bookings with live conflict detection, per-session ledger, admin approval flow. One backend, three surfaces: marketing site, [web app](https://calcendar.com/app), Android APK | Express · MongoDB · Flutter · Docker |
-| **🔐 [EncChat](https://encchat.xyz/download)** 🟢 *Live* | End-to-end encrypted messaging: RSA key exchange with AES session keys, DMs and groups, voice calls, view-once messages, read receipts and presence over STOMP WebSocket. Android APK, plus web and Linux builds | Spring Boot · Flutter · WebSocket · Docker |
+| **🗓️ [Calcendar](https://calcendar.com)** ⏸️ *Paused* | Multi-tenant client management, scheduling, and billing for practitioners. Recurring bookings with live conflict detection, per-session ledger, admin approval flow. One backend, three surfaces: marketing site, [web app](https://calcendar.com/app), Android APK | Express · MongoDB · Flutter · Docker |
+| **🔐 [EncChat](https://encchat.xyz/download)** 🟢 *Live* | End-to-end encrypted messaging: RSA key exchange with AES session keys, DMs and groups, voice calls, view-once messages, read receipts and presence over STOMP WebSocket. Android, web, Linux and Windows | Spring Boot · Flutter · WebSocket · Docker |
 | **⚡ [High Tension (توتر عالي)](https://lell0.itch.io/high-tension)** 🏆 *Game jam winner* | Puzzle game my team of four made for the USEK x BAN Game Jam. You play a stray charge trapped in a building's wiring after a lightning strike, moving only through things that conduct. **[Play it in the browser on itch.io](https://lell0.itch.io/high-tension)**, on phones too, or download for Windows and Linux | Unity · C# · URP · WebGL · Blender |
 | **💧 Water Truck Flow Meter (IoT)** | Embedded volume metering from truck to tank with live field readings and a fallback web UI | Arduino Mega · NodeMCU · Flutter |
 
@@ -196,8 +196,8 @@ Public repositories you can read, clone, and run.
 | Supervised Machine Learning: Regression and Classification | Coursera / Stanford | May 2022 |
 | Scientific Computing with Python | freeCodeCamp | May 2022 |
 | Practical Ethical Hacking | TCM Security | Sep 2021 |
-| CCNA: Switching, Routing and Wireless Essentials | Cisco | Feb 2021 |
-| CCNA: Enterprise Networking, Security and Automation | Cisco | Jul 2020 |
+| CCNA: Enterprise Networking, Security and Automation | Cisco | Feb 2021 |
+| CCNA: Switching, Routing and Wireless Essentials | Cisco | Jul 2020 |
 | Linux Essentials | Cisco | Jul 2020 |
 | CCNA: Introduction to Networks | Cisco | Jun 2020 |
 
