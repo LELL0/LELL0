@@ -20,26 +20,35 @@ Click a picture to open it.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%">
-<a href="https://encchat.xyz/download"><img src="assets/encchat.jpg" width="250" alt="Enc Chat: click to download it"></a>
+<td align="center" valign="top" width="50%">
+<a href="https://encchat.xyz/download"><img src="assets/encchat.jpg" width="380" alt="Enc Chat: click to download it"></a>
 <br>
 <a href="https://encchat.xyz/download"><b>Enc Chat</b></a>
 <br>
 <sub>End-to-end encrypted chat and calls.<br>Android, web, Linux and Windows.</sub>
 </td>
-<td align="center" valign="top" width="33%">
-<a href="https://lell0.itch.io/high-tension"><img src="assets/high-tension.jpg" width="250" alt="High Tension: click to play it in your browser"></a>
+<td align="center" valign="top" width="50%">
+<a href="https://lell0.itch.io/high-tension"><img src="assets/high-tension.jpg" width="380" alt="High Tension: click to play it in your browser"></a>
 <br>
 <a href="https://lell0.itch.io/high-tension"><b>High Tension (توتر عالي)</b></a>
 <br>
 <sub>🏆 Game jam winning puzzle game.<br>Plays in the browser, phones too.</sub>
 </td>
-<td align="center" valign="top" width="33%">
-<a href="https://calcendar.com"><img src="assets/calcendar.jpg" width="250" alt="Calcendar: click to visit the site"></a>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://calcendar.com"><img src="assets/calcendar.jpg" width="380" alt="Calcendar: click to visit the site"></a>
 <br>
 <a href="https://calcendar.com"><b>Calcendar</b></a>
 <br>
 <sub>Scheduling and billing for practitioners.<br>Web and Android.</sub>
+</td>
+<td align="center" valign="top" width="50%">
+<a href="https://obdlens.encchat.xyz/"><img src="assets/obd-lens.jpg" width="380" alt="OBD Lens: click to visit the site"></a>
+<br>
+<a href="https://obdlens.encchat.xyz/"><b>OBD Lens</b></a>
+<br>
+<sub>Reads your car and explains faults in plain words.<br>Android, in closed testing on Google Play.</sub>
 </td>
 </tr>
 </table>
@@ -52,7 +61,7 @@ Client work, so the code is private and the details are kept general.
 <sub>A Python controller, central server and distributed sensors in Docker that watch the external assets of every client and turn what they find into remediation work.</sub>
 
 **SOAR automation (Cortex XSOAR)**<br>
-<sub>A large library of playbooks, automations and integrations joining SIEM, EDR and WAF tools, so triage takes minutes instead of hours.</sub>
+<sub>100+ automations and 30+ integrations built or customized in Python, plus the playbooks that use them, joining SIEM, EDR, firewall, WAF and email security tools, so triage takes minutes instead of hours.</sub>
 
 **Phishing check flow**<br>
 <sub>Every reported email checked end to end (attachments, redirect chains, QR codes, lookalike domains, spoofing) and reduced to one verdict on the incident.</sub>
@@ -90,7 +99,20 @@ B.Eng. in Computer & Telecommunications Engineering, Antonine University (2024).
 
 <a href="https://eliaelkhoury.vercel.app/#skills"><img src="https://skillicons.dev/icons?i=python,java,ts,cs,dart,bash,powershell,docker,linux,git,githubactions,mongodb,postgres,nodejs,express,nextjs,react,tailwind,flutter,spring,flask,cloudflare,unity,arduino,raspberrypi&perline=13" alt="Python, Java, TypeScript, C#, Dart, Bash, PowerShell, Docker, Linux, Git, GitHub Actions, MongoDB, PostgreSQL, Node.js, Express, Next.js, React, Tailwind CSS, Flutter, Spring, Flask, Cloudflare, Unity, Arduino, Raspberry Pi"></a>
 
-**Security:** Cortex XSOAR · SIEM · EDR · WAF · attack surface management · incident response · phishing analysis · OSINT · offensive simulation · agentic AI and LLMs
+**Security:** Cortex XSOAR · SIEM · EDR · firewall · WAF · attack surface management · incident response · phishing analysis · OSINT · offensive simulation · agentic AI and LLMs
+
+**Security tools I have integrated or used:**
+
+| Area | Tools |
+|---|---|
+| SOAR | Palo Alto Cortex XSOAR |
+| EDR and XDR | CrowdStrike Falcon, SentinelOne, Microsoft Defender, Cortex XDR, Trellix, Trend Micro Vision One, Carbon Black, Cisco Orbital, ThreatLocker, Zimperium |
+| SIEM and network detection | FortiSIEM, LogRhythm, Microsoft Sentinel, CrowdStrike LogScale, Darktrace |
+| Firewall, IPS and WAF | External dynamic lists, Cisco Meraki, Azure NSG, TippingPoint, FortiWeb, Imperva, Sucuri, AppTrana |
+| Web and email | Zscaler, Netskope, Cisco Umbrella, Cisco ESA, Mimecast, Exchange Online |
+| Exposure and threat intel | Tenable, Nessus, Qualys, HivePro, CTM360, Recorded Future, Google Threat Intelligence, MISP |
+
+**Cloud:** Oracle Cloud (OCI)
 
 **Certifications:** Practical Ethical Hacking (TCM Security) · Google Cybersecurity · Cisco CCNA (3 courses) · Cisco Linux Essentials · Zaka AI Artificial Intelligence Program
 
